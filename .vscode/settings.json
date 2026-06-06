@@ -1,0 +1,46 @@
+{
+  // Prefer clangd for C/C++ language features (completion, go-to-def, xrefs).
+  // Keep cpptools installed for debugging integration if you want, but disable its IntelliSense.
+  "C_Cpp.intelliSenseEngine": "disabled",
+
+  // clangd extension settings
+  "clangd.arguments": [
+    "--enable-config",
+    "--background-index",
+    "--clang-tidy",
+    "--completion-style=detailed",
+    "--all-scopes-completion",
+    "--function-arg-placeholders",
+    "--header-insertion=iwyu",
+    "--pch-storage=memory"
+  ],
+
+  // Ensure editor suggestions are enabled (Cursor/VS Code UI).
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": false
+  },
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.parameterHints.enabled": true,
+  "editor.snippetSuggestions": "inline",
+
+  // Make sure suggestions work in C/C++ files specifically.
+  "[c]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true
+  },
+  "[cpp]": {
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": true
+  }
+}
+

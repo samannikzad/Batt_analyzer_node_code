@@ -1,0 +1,13 @@
+CompileFlags:
+  # Best case: clangd will use compile_commands.json when present.
+  # Fallback flags below match this CubeIDE STM32F103 project.
+  Add:
+    - --target=arm-none-eabi
+    - -DUSE_HAL_DRIVER
+    - -DSTM32F103xB
+    - -ICore/Inc
+    - -IDrivers/STM32F1xx_HAL_Driver/Inc
+    - -IDrivers/STM32F1xx_HAL_Driver/Inc/Legacy
+    - -IDrivers/CMSIS/Device/ST/STM32F1xx/Include
+    - -IDrivers/CMSIS/Include
+
